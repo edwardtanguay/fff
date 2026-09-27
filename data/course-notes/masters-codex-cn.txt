@@ -1,0 +1,22 @@
+url::https://master.dev/courses/codex/introduction/
+title::Agentic Frontend Development with Codex
+presenter::Katia Gil Guzman, OpenAI
+created::2026-09-24
+---
+- introduction //2026-09-24 17:04:05..
+	- developer experience team at OpenAI
+	- https://developers.openai.com
+	- Codex
+		- OpenAI's AI coding agent designed to help developers write, edit, debug, and complete software engineering tasks
+		- acts more like an autonomous agent
+			- can explore a codebase
+			- make multi-step changes
+			- run tests
+			- propose pull requests
+		- available through 
+			- a CLI
+			- IDE extensions
+			- desktop app
+			- cloud version integrated with ChatGPT
+		- modern Codex (relaunched 2025) is a full agentic system
+			- built on the earlier 2021 Codex model that originally powered GitHub Copilot

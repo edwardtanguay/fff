@@ -1,0 +1,30 @@
+url::https://youtu.be/j_r93YulrUE?is=6JWIEPEMTCGXOj-3
+title::The state of agentic engineering mid-2026
+presenter::Jo Van Eyck
+created::2026-08-04
+---
+- context engineering
+	- still has value
+	- context window
+		- the maximum amount of text (measured in tokens — roughly pieces of words) that the model can see and use at one time when answering you
+		- know that it exists
+	- compacting
+		- process of compressing or summarizing a long conversation history or large amount of context so it still fits inside an AI’s limited context window
+	- start new sessions and subagents
+- harness engineering
+	- puts the engineer back in the driver seat
+	- clear specifications
+	- rules
+	- agent files
+	
+	- linters
+	- security scanners
+	- giving agents ways to check their work
+		- linters
+		- security scanners
+		- static code analysis
+		- test suites
+		- the Ralph loop
+			- in its purest form it is literally a Bash loop that keeps feeding the same prompt into a coding agent over and over:
+Bash
+			- deliberate naivety and repetition: give the agent a clear goal, let it work, verify externally (tests, linters, success criteria), then restart it (often with a completely fresh context window) until the work is actually done. Progress is stored in the filesystem and git rather than in the model’s conversation history, which avoids “context rot.”

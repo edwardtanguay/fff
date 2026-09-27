@@ -93,7 +93,7 @@ export default function Home() {
 					</div>
 
 					<p className="text-sm text-slate-500 font-medium">
-						See more projects by <a href="https://edwards-projects.vercel.app" target="_blank" rel="noopener noreferrer" className="underline">Edward Tanguay</a>
+						See more projects by <a href="https://tanguay.info" target="_blank" rel="noopener noreferrer" className="underline">Edward Tanguay</a>
 					</p>
 				</div>
 			</div>

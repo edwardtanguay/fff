@@ -1,6 +1,6 @@
 url::https://master.dev/courses/claude-code
 title::Claude Code
-presenter::Lydia Hallie (Anthropic)
+presenter::Lydia Hallie, Anthropic
 created::2026-05-20
 ---
 - introduction //2026-07-28 11:27:21..2026-07-28 15:27:24

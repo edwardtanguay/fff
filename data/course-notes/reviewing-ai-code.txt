@@ -1,0 +1,9 @@
+url::https://www.youtube.com/watch?v=bSCwdCaYAEA
+title::Instead of reviewing code, draw treasure maps
+presenter::Jo Van Eyck
+created::2026-07-03
+---
+- Filter out noise that isn't architecture: tests, generated code, lockfiles, build output, docs. 
+- selective attention
+	- which part of the system to look at
+- @@4:31
